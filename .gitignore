@@ -1,0 +1,14 @@
+# Compiled Java & Maven output
+target/
+out/
+*.class
+
+# Local dependencies / JARs
+lib/*.jar
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
